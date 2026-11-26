@@ -19,6 +19,8 @@ window.DB_CONTENT = {
     float:   'Hola Dani, vi tu web y tengo una pregunta.',
     video:   'Hola Dani, vi tu video en la web. Lo que vendo es: ',
     diagnostico: 'Hola Dani, quiero el diagnóstico de $33. Mi negocio es: ',
+    app:         'Hola Dani, vi tu app en la web y quiero una para mi negocio. Lo que necesito es: ',
+    comunidad:   'Hola Dani, quiero entrar a la comunidad del Trono. Avísame cuando abra.',
     fundador:    'Hola Dani, quiero uno de los cupos fundadores del diagnóstico (pago después + testimonio). Mi negocio es: '
   },
 
