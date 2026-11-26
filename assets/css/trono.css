@@ -335,3 +335,35 @@ a.phone{display:block;transition:transform .5s}
 a.phone:hover{transform:perspective(1200px) rotateY(4deg) rotateZ(-1deg) translateY(-6px)}
 @media (max-width:900px){.cases{grid-template-columns:1fr}.case{padding:24px}}
 .hero .fine2{margin-top:10px}
+
+/* ---------- v3: throne photo + Método BOSS panel ---------- */
+.tro-photo{position:relative;z-index:1;width:min(420px,100%);aspect-ratio:2/3;border-radius:28px;overflow:hidden;transform:perspective(1300px) rotateY(10deg) rotateZ(-1.5deg);
+  box-shadow:0 0 0 1px rgba(201,184,255,.35),0 50px 110px -30px rgba(124,77,255,.95),0 0 80px -10px rgba(124,77,255,.45)}
+.tro-photo picture,.tro-photo img{width:100%;height:100%;object-fit:cover}
+.tro-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(5,3,11,.55)),linear-gradient(115deg,rgba(255,255,255,.12),transparent 35%)}
+.tro-badge{position:absolute;z-index:2;left:2%;bottom:9%;display:flex;gap:12px;align-items:center;padding:14px 18px;border-radius:18px;animation:float 7s ease-in-out infinite}
+.tro-badge b{display:block;font-size:15px}.tro-badge small{color:var(--mut);font-size:12px}
+.dotv{width:10px;height:10px;border-radius:50%;background:var(--v2);box-shadow:0 0 14px var(--v2);animation:pulse 1.6s infinite}
+
+.mb{padding:56px;background:radial-gradient(70% 55% at 85% 0%,rgba(124,77,255,.28),transparent 70%),var(--glass)}
+.mb-top{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.mb h2{font-size:clamp(34px,4.6vw,56px)}
+.seal{display:inline-flex;align-items:center;gap:10px;margin-top:24px;padding:10px 16px;border-radius:999px;font-weight:700;font-size:15px;
+  background:linear-gradient(180deg,rgba(155,123,255,.35),rgba(91,48,224,.25));border:1px solid rgba(201,184,255,.5);box-shadow:0 0 30px -6px rgba(124,77,255,.8)}
+.seal .ic{color:#fff}
+.pent{width:100%;height:auto;overflow:visible}
+.pent .pf{fill:rgba(124,77,255,.16)}
+.pent .pl{fill:none;stroke:#e9e2ff;stroke-width:3;stroke-linejoin:round;filter:drop-shadow(0 0 8px rgba(155,123,255,.9))}
+.pent .sp line{stroke:rgba(201,184,255,.55);stroke-width:1.6;stroke-dasharray:5 6;animation:dash 2.4s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-22}}
+.pent .core{fill:url(#pc);stroke:#fff;stroke-width:2.5;filter:drop-shadow(0 0 18px rgba(124,77,255,1))}
+.pent .ct{fill:#fff;font:800 20px var(--f);letter-spacing:.06em}
+.pent .nd circle{fill:#1a0f3a;stroke:#fff;stroke-width:2.5;filter:drop-shadow(0 0 10px rgba(155,123,255,.9))}
+.pent .nn{fill:#c9b8ff;font:500 12px var(--m)}
+.pent .nl{fill:#f4f1ff;font:700 17px var(--f)}
+.mb .pieces{margin-top:44px}
+.mb .pieces li{border-radius:18px;border:1px solid var(--line);background:rgba(5,3,11,.38)}
+.mb .pieces li:last-child{border-color:rgba(201,184,255,.4);background:rgba(124,77,255,.14)}
+@media (max-width:980px){.mb{padding:30px 20px}.mb-top{grid-template-columns:1fr}.pent{max-width:420px;margin-inline:auto}
+  .tro-photo{width:min(330px,86%);transform:none}.tro-badge{left:0;bottom:6%}}
+.tro-art .tro-photo picture{width:100%;height:100%;border-radius:0;box-shadow:none;overflow:visible}

@@ -17,7 +17,7 @@
 
     defaultUser: {
       id: 'local',
-      name: '',
+      name: 'Dani Boss', // demo: el saludo muestra el nombre (la app real lo deja vacío)
       currency: 'USD',
       opening_balance: 0,
       privacy: false,

@@ -39,7 +39,7 @@
     all(c) { return this.data[c] || []; },
     get(c, id) { return this.all(c).find((r) => r.id === id) || null; },
     where(c, pred) { return this.all(c).filter(pred); },
-    user() { return { ...S.defaultUser, ...this.data.users[0] }; },
+    user() { const u = { ...S.defaultUser, ...this.data.users[0] }; if (!u.name) u.name = S.defaultUser.name; return u; }, // demo: visitantes que ya entraron también ven el nombre
     hasDemo() { return S.COLLECTIONS.some((c) => this.all(c).some((r) => r.is_demo)); },
 
     /* ---------- Escritura ---------- */
