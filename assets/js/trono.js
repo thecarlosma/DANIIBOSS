@@ -1,4 +1,4 @@
-/* DANI BOSS · Landing "Detrás del trono": links, starfield, reveal, video, tilt. */
+/* DANI BOSS · Landing "Detrás del trono": links, starfield, reveal, tilt. */
 (function () {
   'use strict';
   var C = window.DB_CONTENT || {}, ct = C.contact || {}, msgs = C.waMessages || {};
@@ -20,12 +20,6 @@
     }, { rootMargin: '0px 0px -8% 0px', threshold: .08 });
     rv.forEach(function (el) { io.observe(el); });
   } else rv.forEach(function (el) { el.classList.add('in'); });
-
-  // Video: play with sound on click
-  var v = document.getElementById('vdVideo'), vp = document.getElementById('vdPlay'), vb = document.getElementById('vbox');
-  if (v && vp) vp.addEventListener('click', function () {
-    v.muted = false; v.controls = true; vb.classList.add('on'); var p = v.play(); if (p && p.catch) p.catch(function () {});
-  });
 
   // Hero tilt (desktop pointer only)
   var st = document.getElementById('stage'), fr = document.getElementById('frame');
