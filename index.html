@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script>document.documentElement.className+=' js'</script>
-<link rel="stylesheet" href="assets/css/trono.css?v=4">
+<link rel="stylesheet" href="assets/css/trono.css?v=5">
 <link rel="preload" as="image" href="assets/trono/dani-walk.webp" type="image/webp">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ProfessionalService","name":"DANI BOSS","url":"https://daniiboss.com/","image":"https://daniiboss.com/assets/trono/dani-walk.jpg","description":"Páginas web, apps con IA y sistemas de venta para marcas personales y negocios. Diagnóstico 1-1 de $33 con garantía.","areaServed":["EC","Latinoamérica"],"founder":{"@type":"Person","name":"Dani Boss","sameAs":["https://instagram.com/thedaniiboss"]},"sameAs":["https://instagram.com/thedaniiboss"]}
@@ -52,7 +52,7 @@
     <div class="top-in glass" id="topBar">
       <a class="brand" href="#main" aria-label="DANI BOSS, inicio"><img class="avatar" src="assets/dani.jpg" alt="" width="36" height="36"><span>DANI <b>BOSS</b></span></a>
       <nav class="nav" aria-label="Principal">
-        <a href="#servicios">Servicios</a><a href="#metodo">Método BOSS</a><a href="#resultados">Resultados</a><a href="#trono">Proyectos</a><a href="#comunidad">Comunidad</a>
+        <a href="#servicios">Servicios</a><a href="#videos">Videos</a><a href="#metodo">Método BOSS</a><a href="#resultados">Resultados</a><a href="#trono">Proyectos</a><a href="#comunidad">Comunidad</a>
       </nav>
       <a class="btn btn-p btn-sm" href="#diagnostico">Agenda</a>
     </div>
@@ -162,6 +162,35 @@
         <p>¿Tu página está en Wix, va lenta o se ve de hace diez años? La paso a una web moderna, rápida y que vende, como hice con Majestic EcuTours y Alejo Vivar Tours.</p>
         <div class="chips"><span>Rediseño</span><span>Más rápida</span><span>Pensada para celular</span></div>
       </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VIDEOS PARA MARCAS ============ -->
+<section id="videos" aria-labelledby="vd-t">
+  <div class="wrap">
+    <div class="head">
+      <p class="kick rv"><i></i>Videos para marcas</p>
+      <h2 id="vd-t" class="rv d1">Videos para anuncios que <span class="grad">se ven de marca grande.</span></h2>
+      <p class="lead rv d2">Grabas con tu celular y yo lo convierto en un anuncio que vende: gancho, subtítulos, gráficos animados, color de cine y música. Estos son algunos de los videos que hago para marcas.</p>
+    </div>
+    <div class="vids">
+      <a class="vid glass rv" href="videos/" aria-label="Ver el video del estudio de tatuajes">
+        <div class="vfr"><video src="videos/media/teaser-tatuajes.mp4" poster="videos/media/poster-tatuajes.jpg" muted loop playsinline preload="none"></video><span class="rec"><i></i>REC</span><span class="pl"><svg aria-hidden="true"><use href="#i-play"/></svg></span></div>
+        <p class="mono">Estudio de tatuajes</p><h3>Anuncio de oferta para pauta</h3>
+      </a>
+      <a class="vid glass rv d1" href="videos/" aria-label="Ver el video de presentación con vocero">
+        <div class="vfr"><video src="videos/media/teaser-inversion.mp4" poster="videos/media/poster-inversion.jpg" muted loop playsinline preload="none"></video><span class="rec"><i></i>REC</span><span class="pl"><svg aria-hidden="true"><use href="#i-play"/></svg></span></div>
+        <p class="mono">Agencia de inversión</p><h3>Presentación con vocero</h3>
+      </a>
+      <a class="vid glass rv d2" href="videos/" aria-label="Ver el video de promoción de temporada">
+        <div class="vfr"><video src="videos/media/teaser-promo.mp4" poster="videos/media/poster-promo.jpg" muted loop playsinline preload="none"></video><span class="rec"><i></i>REC</span><span class="pl"><svg aria-hidden="true"><use href="#i-play"/></svg></span></div>
+        <p class="mono">Agencia de inversión</p><h3>Promo de temporada con cupos</h3>
+      </a>
+    </div>
+    <div class="vids-acts rv">
+      <a class="btn btn-p" href="videos/"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>Ver los videos con sonido</a>
+      <a class="btn btn-wa" data-wa="videos" href="#" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>Quiero un video para mi marca</a>
     </div>
   </div>
 </section>
@@ -388,6 +417,13 @@
 
 <script src="assets/js/content.js"></script>
 <script src="assets/js/trono.js?v=3"></script>
+<script>
+(function(){var vs=document.querySelectorAll('.vfr video');if(!vs.length)return;
+ if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ if(!('IntersectionObserver' in window)){vs.forEach(function(v){v.play().catch(function(){})});return}
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){v.play().catch(function(){})}else{v.pause()}})},{threshold:.35});
+ vs.forEach(function(v){io.observe(v)})})();
+</script>
 <script src="assets/js/pixel.js" defer></script>
 </body>
 </html>

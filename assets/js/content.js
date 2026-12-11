@@ -18,6 +18,7 @@ window.DB_CONTENT = {
     closing: 'Hola Dani, quiero saber qué pieza del Método BOSS le falta a mi negocio.',
     float:   'Hola Dani, vi tu web y tengo una pregunta.',
     video:   'Hola Dani, vi tu video en la web. Lo que vendo es: ',
+    videos:  'Hola Dani, vi tus videos para marcas y quiero uno para mi marca. Lo que vendo es: ',
     diagnostico: 'Hola Dani, quiero el diagnóstico de $33. Mi negocio es: ',
     app:         'Hola Dani, vi tu app en la web y quiero una para mi negocio. Lo que necesito es: ',
     comunidad:   'Hola Dani, quiero entrar a la comunidad del Trono. Avísame cuando abra.',

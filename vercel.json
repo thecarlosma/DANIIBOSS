@@ -20,6 +20,11 @@
       "source": "/orden",
       "destination": "/orden/",
       "permanent": true
+    },
+    {
+      "source": "/videos",
+      "destination": "/videos/",
+      "permanent": true
     }
   ]
 }

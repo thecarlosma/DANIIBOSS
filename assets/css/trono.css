@@ -350,3 +350,20 @@ a.phone:hover{transform:perspective(1200px) rotateY(4deg) rotateZ(-1deg) transla
 @media (max-width:980px){.mb{padding:30px 20px}.mb-top{grid-template-columns:1fr}.pent{max-width:420px;margin-inline:auto}
   .tro-photo{width:min(330px,86%);transform:none}.tro-badge{left:0;bottom:6%}}
 .tro-art .tro-photo picture{width:100%;height:100%;border-radius:0;box-shadow:none;overflow:visible}
+
+/* ---------- videos para marcas ---------- */
+.vids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.vid{display:grid;gap:10px;padding:14px 14px 20px;color:var(--ink);transition:transform .25s}
+.vid:hover{transform:translateY(-4px)}
+.vid h3{font-size:19px;line-height:1.25;padding-inline:4px}
+.vid .mono{padding-inline:4px;margin-top:6px}
+.vfr{position:relative;aspect-ratio:9/16;border-radius:16px;overflow:hidden;background:#000;border:1px solid var(--line2);box-shadow:0 30px 70px -34px rgba(124,77,255,1)}
+.vfr video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.vfr .rec{position:absolute;left:10px;top:10px;display:flex;align-items:center;gap:6px;padding:5px 9px;border-radius:8px;background:rgba(5,3,11,.6);font:600 11px/1 var(--m);letter-spacing:.1em;color:#fff}
+.vfr .rec i{width:7px;height:7px;border-radius:50%;background:#ff3b48;animation:recb 1.2s steps(2,start) infinite}
+@keyframes recb{to{visibility:hidden}}
+.vfr .pl{position:absolute;right:12px;bottom:12px;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(180deg,#9a78ff,#6d3cf5);box-shadow:0 10px 30px -8px rgba(124,77,255,1)}
+.vfr .pl svg{width:20px;height:20px;color:#fff;margin-left:2px}
+.vids-acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+@media (max-width:900px){.vids{grid-template-columns:repeat(3,minmax(220px,1fr));overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;margin-inline:-16px;padding-inline:16px}.vid{scroll-snap-align:start}}
+@media (max-width:640px){.vids{grid-template-columns:repeat(3,72%)}.vids-acts .btn{width:100%}}
